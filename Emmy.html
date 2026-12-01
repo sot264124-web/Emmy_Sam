@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Viewport settings for responsive layout across mobile, tablet, and desktop -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Love, Happy New Month ❤️</title>
+
+  <!-- Load Tailwind CSS for layout and utility styling -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Load Google Fonts: Lora for romantic editorial body text and Playfair Display for headings -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <style>
+    /* Custom typography and subtle romantic animations */
+    body {
+      font-family: 'Lora', Georgia, serif;
+      background: radial-gradient(circle at top center, #1d4ed8 0%, #172554 55%, #091129 100%);
+      color: #f8fafc;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .font-display {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(105vh) translateX(0px) scale(0.85) rotate(0deg);
+        opacity: 0;
+      }
+      15% {
+        opacity: 0.55;
+      }
+      50% {
+        transform: translateY(50vh) translateX(14px) scale(1) rotate(8deg);
+        opacity: 0.45;
+      }
+      85% {
+        opacity: 0.35;
+      }
+      100% {
+        transform: translateY(-12vh) translateX(-10px) scale(0.9) rotate(-6deg);
+        opacity: 0;
+      }
+    }
+
+    @keyframes gentlePulse {
+      0%, 100% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.08);
+      }
+    }
+
+    @keyframes cardReveal {
+      from {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .floating-item {
+      position: fixed;
+      bottom: -40px;
+      pointer-events: none;
+      user-select: none;
+      z-index: 0;
+      animation-name: floatUp;
+      animation-timing-function: linear;
+      animation-iteration-count: infinite;
+    }
+
+    .heart-pulse {
+      display: inline-block;
+      animation: gentlePulse 2.4s ease-in-out infinite;
+    }
+
+    .letter-card {
+      animation: cardReveal 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Smooth horizontal scrolling ticker banner animation */
+    @keyframes tickerScroll {
+      0% {
+        transform: translateX(0%);
+      }
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    .ticker-track {
+      display: flex;
+      width: max-content;
+      animation: tickerScroll 22s linear infinite;
+    }
+
+    .ticker-wrapper:hover .ticker-track {
+      animation-play-state: paused;
+    }
+.photo-side {
+  flex: 0 0 340px;
+}
+
+.fade-photo-box {
+  position: relative;
+  border-radius: 22px;
+  overflow: hidden;
+}
+
+.fade-photo-box img {
+  display: block;
+  width: 100%;
+  height: auto;
+  /* Fades the bottom and edges smoothly */
+  -webkit-mask-image:
+    linear-gradient(to bottom, rgba(0, 0, 0, 1) 58%, rgba(0, 0, 0, 0) 100%),
+    linear-gradient(to right, rgba(0, 0, 0, 0.25) 0%, rgba(0, 0, 0, 1) 12%, rgba(0, 0, 0, 1) 88%, rgba(0, 0, 0, 0.25) 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to bottom, rgba(0, 0, 0, 1) 58%, rgba(0, 0, 0, 0) 100%),
+    linear-gradient(to right, rgba(0, 0, 0, 0.25) 0%, rgba(0, 0, 0, 1) 12%, rgba(0, 0, 0, 1) 88%, rgba(0, 0, 0, 0.25) 100%);
+  mask-composite: intersect;
+}
+
+/* Extra blue gradient overlay at the bottom for a rich blend */
+.fade-photo-box::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(10, 37, 88, 0) 50%,
+    rgba(10, 37, 88, 0.85) 88%,
+    rgba(10, 37, 88, 1) 100%
+  );
+  pointer-events: none;
+}
+  </style>
+</head>
+<body class="relative antialiased selection:bg-sky-300/30 selection:text-white">
+
+  <!-- Top moving scrolling banner ("Thank you my little Queen") -->
+  <div class="ticker-wrapper fixed top-0 left-0 right-0 z-20 overflow-hidden bg-blue-950/85 backdrop-blur-md border-b border-sky-300/25 py-2.5 shadow-md">
+    <div class="ticker-track items-center text-sky-100 text-xs sm:text-sm tracking-wider font-medium">
+      <div class="flex items-center shrink-0">
+        <span class="mx-6">✦ Thank you my little Queen 💙</span>
+        <span class="mx-6">✦ Thank you Emmy ❤️</span>
+        <span class="mx-6">✦ Thank you my little Queen 💙</span>
+        <span class="mx-6">✦ Thank you Emmy ❤️</span>
+        <span class="mx-6">✦ Thank you my little Queen 💙</span>
+        <span class="mx-6">✦ Thank you Emmy ❤️</span>
+      </div>
+      <div class="flex items-center shrink-0" aria-hidden="true">
+        <span class="mx-6">✦ Thank you my little Queen 💙</span>
+        <span class="mx-6">✦ Thank you Emmy ❤️</span>
+        <span class="mx-6">✦ Thank you my little Queen 💙</span>
+        <span class="mx-6">✦ Thank you Emmy ❤️</span>
+        <span class="mx-6">✦ Thank you my little Queen 💙</span>
+        <span class="mx-6">✦ Thank you Emmy ❤️</span>
+      </div>
+    </div>
+  </div>
+<!-- Ambient background layer for floating hearts and stars -->
+  <div id="ambient-layer" aria-hidden="true" class="fixed inset-0 overflow-hidden pointer-events-none z-0"></div>
+
+  <!-- Main layout container -->
+  <main class="relative z-10 min-h-screen w-full max-w-6xl mx-auto flex flex-col lg:flex-row items-center lg:items-start justify-center gap-8 lg:gap-10 px-4 pt-16 pb-12 sm:px-6 sm:pt-20 sm:pb-14 lg:pt-24 lg:pb-16">
+
+    <!-- Side Photo Section with smooth fade-out into the blue background -->
+    <aside class="photo-side">
+  <div class="fade-photo-box">
+    <img id="couplePhoto" src="e1.jpeg" alt="Us together" />
+  </div>
+</aside>
+  <!-- Container for subtle floating hearts and stars in the background -->
+  <div id="ambient-layer" aria-hidden="true" class="fixed inset-0 overflow-hidden pointer-events-none z-0"></div>
+
+  <!-- Main centered content wrapper -->
+  <main class="relative z-10 min-h-screen w-full flex flex-col items-center justify-center px-4 pt-16 pb-10 sm:px-6 sm:pt-20 sm:pb-14 lg:py-16">
+    <article class="letter-card w-full max-w-2xl rounded-3xl bg-slate-950/55 backdrop-blur-md border border-sky-300/20 shadow-2xl shadow-blue-950/80 px-6 py-8 sm:px-10 sm:py-12 md:px-12 md:py-14">
+
+      <!-- Top December badge -->
+      <div class="flex justify-center mb-6">
+        <span class="inline-flex items-center gap-2 rounded-full bg-blue-500/15 border border-sky-300/25 px-4 py-1.5 text-xs sm:text-sm tracking-widest uppercase text-sky-200">
+          <span>✦</span>
+          <span>Welcome December</span>
+          <span>✦</span>
+        </span>
+      </div>
+
+      <!-- Heading / Greeting -->
+      <header class="text-center mb-8 sm:mb-10">
+        <h1 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-white leading-tight">
+          My Love, Happy New Month <span class="heart-pulse" aria-label="heart">❤️</span>
+        </h1>
+        <div class="mt-5 mx-auto h-px w-24 bg-gradient-to-r from-transparent via-sky-300/60 to-transparent"></div>
+      </header>
+
+      <!-- Letter Paragraphs -->
+      <div class="space-y-6 text-base sm:text-lg leading-relaxed sm:leading-loose text-slate-100/95">
+        <p>
+          As we step into December, I don’t want the month to begin without telling you how much you mean to me. Sometimes I find it difficult to put everything I feel into words but tonight I want to make the effort because you deserve to hear it.
+        </p>
+
+        <p>
+          Thank you for being part of my life, for the moments we’ve shared, the laughter, the conversations, the care and even the little things you do that you might think I don’t notice. I notice more than I sometimes say and I appreciate having you in my life. You have become part of so many of my thoughts, my moments and the things I look forward to.
+        </p>
+
+        <p>
+          I know we haven’t always had the easiest moments and I know I haven’t always gotten things right. There are times I could have handled things better, understood you more, listened more carefully or made you feel more appreciated. As we enter this new month, I don’t want to just say beautiful words I want to keep learning, growing and becoming better in the way I love and treat you. You deserve love that comes with patience, honesty, respect, effort and understanding.
+        </p>
+
+        <p>
+          My prayer for you this December is that happiness finds you in ways you never expected, that God blesses everything you put your heart into, that your worries become lighter and that you never run out of reasons to smile. May this month bring you peace, favour, opportunities and beautiful moments that remind you how special life can be.
+        </p>
+
+        <p>
+          And for us, I hope December brings more understanding, more laughter, more beautiful memories, and a stronger bond. I hope we learn to handle difficult moments better, appreciate each other more and never forget that behind every disagreement are two hearts that deserve to be understood.
+        </p>
+
+        <p>
+          I just want you to end November knowing that you are appreciated and begin December knowing that I genuinely wish beautiful things for you. Thank you for being you and thank you for being part of my life.
+        </p>
+      </div>
+
+      <!-- Closing Message -->
+      <footer class="mt-9 pt-7 border-t border-sky-300/20 text-center">
+        <p class="font-display italic text-xl sm:text-2xl text-sky-100 leading-relaxed">
+          Happy new month, my love. <span class="heart-pulse not-italic" aria-label="heart">❤️</span> May December be beautiful to you, beautiful for us, and filled with things our hearts have been hoping for.
+        </p>
+      </footer>
+
+    </article>
+  </main>
+
+  <script>
+    /**
+     * Populates the background with gentle floating hearts and stars
+     * while safely handling any unexpected DOM issues.
+     */
+    (function createFloatingAccents() {
+      try {
+        const container = document.getElementById('ambient-layer');
+        if (!container) return;
+
+        const symbols = ['✦', '✧', '💙', '✨', '♡'];
+        const isSmallScreen = window.innerWidth < 640;
+        const totalItems = isSmallScreen ? 14 : 24;
+
+        for (let i = 0; i < totalItems; i++) {
+          const item = document.createElement('span');
+          const symbol = symbols[i % symbols.length];
+          const leftPercent = ((i * 37) % 94) + 3;
+          const duration = 12 + (i % 9) * 2.2;
+          const delay = -((i * 2.7) % duration);
+          const fontSize = 0.85 + (i % 4) * 0.25;
+
+          item.className = 'floating-item text-sky-200/70';
+          item.textContent = symbol;
+          item.style.left = `${leftPercent}%`;
+          item.style.fontSize = `${fontSize}rem`;
+          item.style.animationDuration = `${duration}s`;
+          item.style.animationDelay = `${delay}s`;
+
+          container.appendChild(item);
+        }
+      } catch (error) {
+        // Silently fail so the main letter remains completely readable
+        console.error('Background accent initialization error:', error);
+      }
+    })();
+  </script>
+</body>
+</html>
